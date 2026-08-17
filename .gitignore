@@ -1,0 +1,22 @@
+# colcon workspace build artifacts
+build/
+install/
+log/
+
+# Python
+*.pyc
+__pycache__/
+
+# Cython build output
+*.so
+scan_simulator_2d.cpp
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.sw*
+
+# misc
+log.npz
+.ipynb_checkpoints/
